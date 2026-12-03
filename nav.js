@@ -321,7 +321,7 @@
           <span class="nav-dd-dot" style="background:#9B72CF"></span>BLA Business
         </a>
         <a href="particular.html"${page==='particular.html'?' class="active"':''}>
-          <span class="nav-dd-dot" style="background:#036896"></span>Classes Particulars
+          <span class="nav-dd-dot" style="background:#38BDF8"></span>Classes Particulars
         </a>
       </div>
     </div>
@@ -378,7 +378,7 @@ ${cursosDropdown}
     { href:'adults.html',      dot:'#1B5E3A', label:'Adults' },
     { href:'frances.html',     dot:'#FFB800', label:"L'École de Français" },
     { href:'business.html',    dot:'#9B72CF', label:'Business' },
-    { href:'particular.html',  dot:'#036896', label:'Particulars' },
+    { href:'particular.html',  dot:'#38BDF8', label:'Particulars' },
   ];
 
   /* Submenú intern de cada curs: tret a totes les pàgines (la barra de cursos ja fa de menú).
@@ -470,7 +470,7 @@ ${cursosDropdown}
         <a href="adults.html"${page==='adults.html'?' class="active"':''}><span class="nav-dd-dot" style="background:#1B5E3A"></span>Adults · +18 anys</a>
         <a href="frances.html"${page==='frances.html'?' class="active"':''}><span class="nav-dd-dot" style="background:#FFB800"></span>L'École de Français</a>
         <a href="business.html"${page==='business.html'?' class="active"':''}><span class="nav-dd-dot" style="background:#9B72CF"></span>BLA Business</a>
-        <a href="particular.html"${page==='particular.html'?' class="active"':''}><span class="nav-dd-dot" style="background:#036896"></span>Classes Particulars</a>
+        <a href="particular.html"${page==='particular.html'?' class="active"':''}><span class="nav-dd-dot" style="background:#38BDF8"></span>Classes Particulars</a>
       </div>
     </div>
     <a class="nav-mobile-item" href="${contactHref}">Contacte</a>
