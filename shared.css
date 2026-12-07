@@ -71,7 +71,7 @@ footer :focus-visible,.qs-cta-in :focus-visible,.hB :focus-visible{outline-color
 
 /* ---------- LAYOUT DE SECCIO ---------- */
 .section{
-  padding:80px 32px;
+  padding:56px 32px;
   border-bottom:1px solid var(--line);
   scroll-margin-top:130px;
 }
