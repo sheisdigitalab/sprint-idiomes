@@ -8,7 +8,7 @@
 <link rel="preload" href="fonts/bricolage-grotesque-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="shared.css?v=13">
+<link rel="stylesheet" href="shared.css?v=14">
 <style>
 :root{
   --cream:#FAF5EA;
@@ -115,7 +115,7 @@ button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
 
 /* ── CURS SECTION ── */
 .curs-section{
-  padding:56px 32px;
+  padding:clamp(32px,5.4vh,44px) 32px;
   border-bottom:1px solid var(--line);
   scroll-margin-top:120px;
 }
@@ -123,7 +123,7 @@ button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
 .curs-inner{max-width:1480px;margin:0 auto}
 .curs-head{
   display:flex;justify-content:space-between;align-items:flex-start;
-  gap:24px;margin-bottom:40px;
+  gap:24px;margin-bottom:24px;
   padding-left:20px;
   border-left:4px solid var(--cat-color, var(--blue));
 }
@@ -142,7 +142,7 @@ button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
 }
 .curs-head p{
   font-size:15px;color:var(--ink-soft);
-  line-height:1.6;max-width:540px;
+  line-height:1.6;max-width:680px;
 }
 .curs-path{
   display:flex;align-items:center;gap:6px;
@@ -179,8 +179,8 @@ button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
   background:#fff;
   border:1.5px solid var(--line);
   border-radius:18px;
-  padding:24px;
-  display:flex;flex-direction:column;gap:12px;
+  padding:18px 20px;
+  display:flex;flex-direction:column;gap:8px;
   position:relative;overflow:hidden;
 }
 .level-card::before{
@@ -432,7 +432,7 @@ button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
   ]
 }
   </script>
-<style id="ty-scale">/* Escala tipogràfica comuna: etiqueta 13, h1 76, subtítol 20, h2 48, entradeta 18, títol de targeta 22, text 17 */.page-hero-sub{font-size:20px;font-weight:500}.curs-head-left p{font-size:18px}.cta-band-inner p{font-size:18px}</style>
+<style id="ty-scale">/* Escala tipogràfica comuna: etiqueta 13, h1 60, subtítol 20, h2 40, entradeta 18, títol de targeta 22, text 17 */.page-hero-sub{font-size:20px;font-weight:500}.curs-head-left p{font-size:18px}.cta-band-inner p{font-size:18px}</style>
 </head>
 <body>
 

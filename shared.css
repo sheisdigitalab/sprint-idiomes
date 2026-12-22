@@ -23,7 +23,7 @@
      mes gran, per ser pagina de campanya). */
   --fs-label:13px;
   --fs-nav:12px;
-  --fs-h2:clamp(28px,4vw,48px);
+  --fs-h2:clamp(26px,3.1vw,40px);
   --fs-h1:clamp(36px,5vw,60px);
 }
 
@@ -71,12 +71,12 @@ footer :focus-visible,.qs-cta-in :focus-visible,.hB :focus-visible{outline-color
 
 /* ---------- LAYOUT DE SECCIO ---------- */
 .section{
-  padding:56px 32px;
+  padding:clamp(32px,5.4vh,44px) 32px;
   border-bottom:1px solid var(--line);
   scroll-margin-top:130px;
 }
 .section-inner{max-width:1480px;margin:0 auto}
-.section-lead{font-size:18px;color:var(--ink-soft);line-height:1.6;max-width:620px;margin-bottom:48px}
+.section-lead{font-size:18px;color:var(--ink-soft);line-height:1.6;max-width:680px;margin-bottom:32px}
 
 /* ---------- SUBNAV (navegacio interna de la pagina, per ancores) ---------- */
 .subnav-inner{
@@ -125,7 +125,7 @@ footer :focus-visible,.qs-cta-in :focus-visible,.hB :focus-visible{outline-color
 
 /* ---------- HERO / CTA-BAND (peces comunes) ---------- */
 .hero-inner{max-width:1480px;margin:0 auto;position:relative;z-index:1}
-.hero-stats{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:40px}
+.hero-stats{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
 .lc-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
 .cta-band-inner{max-width:620px;margin:0 auto;position:relative;z-index:1}
 .cta-btns{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
@@ -171,17 +171,17 @@ footer :focus-visible,.qs-cta-in :focus-visible,.hB :focus-visible{outline-color
 .hs-card{background:#fff;border-radius:22px;padding:8px 8px 10px;border:1px solid rgba(21,32,61,.08)}
 /* graella setmanal: nivells a les files, dies de la setmana a dalt */
 .hs-grid{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed}
-.hs-grid th{font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);text-align:center;padding:14px 6px 12px;border-bottom:2px solid rgba(21,32,61,.08)}
+.hs-grid th{font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);text-align:center;padding:10px 6px 8px;border-bottom:2px solid rgba(21,32,61,.08)}
 .hs-grid th:first-child{width:24%;text-align:left;padding-left:14px;color:var(--ink-soft)}
-.hs-grid td{padding:10px 5px;text-align:center;vertical-align:middle;border-bottom:1px solid rgba(21,32,61,.06)}
+.hs-grid td{padding:6px 5px;text-align:center;vertical-align:middle;border-bottom:1px solid rgba(21,32,61,.06)}
 .hs-grid tr:last-child td{border-bottom:none}
 .hs-grid td:first-child{text-align:left;padding-left:14px}
 .hs-grid tbody tr:hover td{background:color-mix(in srgb,var(--hs-c) 4%,#fff)}
 .hs-name{display:flex;align-items:center;gap:8px;font-family:var(--font-display);font-weight:800;font-size:18px;letter-spacing:-0.01em;color:var(--ink);line-height:1.2}
 .hs-name::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--hs-c);flex-shrink:0}
-.hs-sub{display:block;font-size:15.5px;font-weight:600;color:var(--ink-soft);padding-left:17px;margin-top:3px}
-.hs-t{display:block;font-weight:800;font-size:14.5px;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap;background:color-mix(in srgb,var(--hs-c) 10%,#fff);border-radius:9px;padding:7px 4px}
-.hs-t + .hs-t{margin-top:5px}
+.hs-sub{display:block;font-size:14.5px;font-weight:600;color:var(--ink-soft);padding-left:17px;margin-top:1px}
+.hs-t{display:block;line-height:1.2;font-weight:800;font-size:14.5px;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap;background:color-mix(in srgb,var(--hs-c) 10%,#fff);border-radius:9px;padding:4px 4px}
+.hs-t + .hs-t{margin-top:4px}
 .hs-none{color:rgba(21,32,61,.25);font-weight:700}
 .hs-list{display:none}
 /* entrada suau */

@@ -431,10 +431,10 @@ section{padding:64px 32px;max-width:1480px;margin:0 auto;position:relative}
 
 /* Per què: bloc fosc amb foto real */
 #perque{padding-top:0;padding-bottom:0}
-.why-wrap{background:var(--ink);border-radius:40px;padding:64px;display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center;color:#fff;position:relative;overflow:hidden}
+.why-wrap{background:var(--ink);border-radius:40px;padding:48px 56px;display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center;color:#fff;position:relative;overflow:hidden}
 /* Sense el cercle blau translúcid que tapava la foto (petició de la Jenn, 19/11/2026) */
-.why-photo{position:relative;margin:0;border-radius:28px;overflow:hidden;aspect-ratio:4/5;align-self:stretch}
-.why-photo img{width:100%;height:100%;object-fit:cover}
+.why-photo{position:relative;margin:0;border-radius:28px;overflow:hidden;min-height:380px;align-self:stretch}
+.why-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .why-sticker{position:absolute;left:18px;bottom:18px;background:var(--yellow);color:var(--ink);border-radius:18px;padding:10px 16px;font-weight:800;font-size:13px;line-height:1.1}
 .why-sticker b{display:block;font-family:var(--font-display);font-size:30px;letter-spacing:-0.03em}
 .why-main{position:relative;z-index:1}
@@ -555,7 +555,7 @@ section{padding:64px 32px;max-width:1480px;margin:0 auto;position:relative}
   .audience{grid-template-columns:repeat(4,1fr);gap:16px}
   .bubble{width:100%;height:auto}
   .why-wrap{grid-template-columns:1fr;padding:40px 24px;border-radius:28px}
-  .why-photo{aspect-ratio:16/10}
+  .why-photo{aspect-ratio:16/10;min-height:0}
   #perque .why{grid-template-columns:1fr 1fr}
 }
 @media (max-width:600px){
@@ -575,15 +575,15 @@ section{padding:64px 32px;max-width:1480px;margin:0 auto;position:relative}
 
 /* =================== ALINEACIÓ I RITME =================== */
 /* Totes les seccions comparteixen la mateixa amplada (1480px, com el menú) i el mateix espai entre blocs */
-#per-a-qui{margin:0 auto;padding:120px 32px;border-radius:0;background:none}
+#per-a-qui{margin:0 auto;padding:clamp(48px,8vh,72px) 32px;border-radius:0;background:none}
 #per-a-qui .section-head{text-align:center;margin-bottom:0}
 #per-a-qui .section-title,#per-a-qui .section-lead{margin-left:auto;margin-right:auto}
-.audience{margin-top:48px}
+.audience{margin-top:32px}
 #perque{padding:0 32px}
-#contacte{margin-top:0;padding-top:120px;padding-bottom:120px}
-#contacte .section-head{margin-bottom:48px}
+#contacte{margin-top:0;padding-top:clamp(48px,8vh,72px);padding-bottom:clamp(48px,8vh,72px)}
+#contacte .section-head{margin-bottom:32px}
 /* Com arribar: mateixes columnes que la targeta i el formulari de sobre */
-.arribar{grid-template-columns:1fr 1.1fr;gap:48px;margin-top:48px;align-items:center}
+.arribar{grid-template-columns:1fr 1.1fr;gap:48px;margin-top:32px;align-items:center}
 .arribar-txt{order:-1;padding:0 44px}
 @media (max-width:960px){
   #per-a-qui{padding:88px 22px}

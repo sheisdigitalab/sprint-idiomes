@@ -8,7 +8,7 @@
 <link rel="preload" href="fonts/bricolage-grotesque-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="shared.css?v=13">
+<link rel="stylesheet" href="shared.css?v=14">
 <style>
 :root{
   --cream:#FAF5EA;
@@ -39,7 +39,7 @@ button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
 .kids-hero{
   background:linear-gradient(180deg, #FFEEE5 0%, var(--cream) 100%);
   border-bottom:1px solid var(--line);
-  padding:60px 32px 52px;
+  padding:40px 32px 36px;
   position:relative;overflow:hidden;
 }
 .kids-hero-photo{
@@ -87,10 +87,10 @@ button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
 .btn-outline:hover{border-color:var(--ink);background:var(--cream)}
 
 /* ── SECTION SHARED ── */
-.section{padding:56px 32px;border-bottom:1px solid var(--line)}
+.section{padding:clamp(32px,5.4vh,44px) 32px;border-bottom:1px solid var(--line)}
 .section-lead{
   font-size:18px;color:var(--ink-soft);line-height:1.6;
-  max-width:620px;margin-bottom:48px;
+  max-width:680px;margin-bottom:32px;
 }
 
 /* ── METODOLOGIA (secció nova) ── */
@@ -107,22 +107,22 @@ button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
   transition:gap .2s,border-color .2s;
 }
 .metodo-link-kids:hover{gap:14px;border-color:var(--kids)}
-.metodo-cards-kids{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;padding-bottom:48px}
+.metodo-cards-kids{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;padding-bottom:28px}
 .metodo-card-kids{
-  position:relative;padding:30px 30px 34px;border-radius:30px;
+  position:relative;padding:22px 24px 24px;border-radius:26px;
   background:var(--mck-bg);overflow:hidden;
   transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s;
 }
-.metodo-card-kids:nth-child(even){transform:translateY(32px)}
+.metodo-card-kids:nth-child(even){transform:translateY(20px)}
 .metodo-card-kids:hover{transform:translateY(-5px) rotate(-1deg);box-shadow:0 22px 44px -18px var(--mck-shadow)}
-.metodo-card-kids:nth-child(even):hover{transform:translateY(26px) rotate(1deg)}
+.metodo-card-kids:nth-child(even):hover{transform:translateY(14px) rotate(1deg)}
 .mck-num{
   position:absolute;top:14px;right:22px;
   font-family:var(--font-display);font-weight:800;font-size:64px;line-height:1;
   letter-spacing:-0.04em;color:var(--mck-color);opacity:.16;
 }
 .mck-icon{
-  margin-bottom:22px;width:62px;height:62px;border-radius:50%;
+  margin-bottom:14px;width:48px;height:48px;border-radius:50%;
   background:#fff;color:var(--mck-color);
   display:flex;align-items:center;justify-content:center;
   box-shadow:0 8px 20px -8px var(--mck-shadow);
@@ -130,7 +130,7 @@ button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
 }
 .metodo-card-kids:hover .mck-icon{transform:rotate(0) scale(1.08)}
 .mck-title{font-family:var(--font-display);font-weight:800;letter-spacing:-0.01em;margin-bottom:10px;color:var(--ink)}
-.mck-text{font-size:17px;color:var(--ink-soft);line-height:1.6}
+.mck-text{font-size:16px;color:var(--ink-soft);line-height:1.5}
 .mck-1{--mck-color:#CC3300;--mck-bg:#FFF0EA;--mck-shadow:rgba(204,51,0,.45)}
 .mck-2{--mck-color:#9B6A00;--mck-bg:#FFF0C7;--mck-shadow:rgba(230,160,0,.45)}
 .mck-3{--mck-color:#1474AA;--mck-bg:#DCF1FD;--mck-shadow:rgba(30,150,220,.4)}
@@ -399,7 +399,7 @@ button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
 @media(max-width:1100px){.kc-doodles .kd2,.kc-doodles .kd4,.kc-doodles .kd5{display:none}}
 
 /* Fotos alineades amb la resta de seccions: comencen al mateix marge esquerre */
-@media(min-width:961px){.fotos-deck{justify-self:stretch;max-width:none;width:calc(100% - 30px)}}
+@media(min-width:961px){.fotos-wrap{grid-template-columns:min(60%,calc(84vh + 30px)) 1fr}.fotos-deck{justify-self:stretch;max-width:none;width:calc(100% - 30px)}}
 
 /* WhatsApp amb el verd real de la marca (#25D366). Text fosc perquè es llegeixi bé (el blanc no arriba al contrast mínim) */
 .btn-wa{background:#25D366;color:#0B2E1C}
